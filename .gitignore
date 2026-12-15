@@ -3,3 +3,11 @@ dist/
 data/
 private_storage/
 .env
+
+node_modules/
+dist/
+private_storage/
+supplier-due-/
+
+
+supplier-due-/
